@@ -24,6 +24,24 @@
          "Item" : "6219fd5450a448779a7c7b8fb249232e",
          "Asset" : "90ab4c3f02ce451f9d01dd7be288eb67",
          "Version" : "*"
+      },
+      {
+         "Namespace" : "d9e76774ab0f446c9a506a79e0255252",
+         "Item" : "a98f2e379a9d4f5fb459e0864cee310e",
+         "Asset" : "5b228337d14a45bab8384c44c207c12f",
+         "Version" : "*"
+      },
+      {
+         "Namespace" : "d9e76774ab0f446c9a506a79e0255252",
+         "Item" : "d7d0ab21142e4886b03c9dec0189b313",
+         "Asset" : "35cba02883094efbaa5996ce9c6a10f0",
+         "Version" : "*"
+      },
+      {
+         "Namespace" : "d9e76774ab0f446c9a506a79e0255252",
+         "Item" : "ea4643e772284d1c9e39a923db4ed446",
+         "Asset" : "401cc2a1b92841f39ae4dc73052f669f",
+         "Version" : "*"
       }
    ],
    "Data" : [
